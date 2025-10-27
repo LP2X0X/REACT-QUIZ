@@ -1,0 +1,15 @@
+.startScreen {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1.2rem;
+}
+
+.startScreenHeader {
+  font-size: 2.5rem;
+}
+
+.startScreenSubHeader {
+  font-size: 1.5rem;
+  margin-bottom: 1rem;
+}

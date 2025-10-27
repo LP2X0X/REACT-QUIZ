@@ -1,0 +1,11 @@
+.timer {
+  outline: none;
+  box-shadow: none;
+  padding: 0.5em 1.4em;
+  background-color: var(--color-darkest);
+  border-radius: 1.5rem;
+  font-size: 1rem;
+  color: var(--color-medium);
+  border: 2px solid var(--color-dark);
+  font-weight: 600;
+}
