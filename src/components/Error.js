@@ -2,7 +2,7 @@ import styles from "./Error.module.css";
 
 function Error() {
   return (
-    <p>
+    <p className={styles.error}>
       There is something wrong <span>😑</span>
     </p>
   );

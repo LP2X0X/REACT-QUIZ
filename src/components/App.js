@@ -11,11 +11,10 @@ import Progress from "./Progress";
 import FinishScreen from "./FinishScreen";
 import Button from "./Button";
 import Timer from "./Timer";
+import NextButton from "./NextButton";
 
 function App() {
   const { answer, index, questionCount, status, dispatch } = useQuiz();
-  console.log(index);
-  console.log(questionCount);
 
   return (
     <div className={styles.app}>
@@ -29,11 +28,7 @@ function App() {
             <Question />
             <Footer>
               <Timer />
-              {answer !== null && index < questionCount - 1 && (
-                <Button onClick={() => dispatch({ type: "nextQuestion" })}>
-                  Next
-                </Button>
-              )}
+              {answer !== null && index < questionCount - 1 && <NextButton />}
               {answer !== null && index === questionCount - 1 && (
                 <Button onClick={() => dispatch({ type: "finish" })}>
                   Finish

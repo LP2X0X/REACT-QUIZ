@@ -1,4 +1,6 @@
+import { keyboard } from "@testing-library/user-event/dist/keyboard";
 import { useQuiz } from "../contexts/QuizContext";
+import { useKey } from "../hooks/useKey";
 import Button from "./Button";
 import styles from "./StartScreen.module.css";
 
@@ -8,6 +10,14 @@ function StartScreen() {
   function handleClick() {
     dispatch({ type: "start" });
   }
+
+  function startQuiz(e) {
+    if (e.code === "Space") {
+      handleClick();
+    }
+  }
+
+  useKey({ event: "keydown", callback: startQuiz });
 
   return (
     <section className={styles.startScreen}>
