@@ -1,70 +1,100 @@
-# Getting Started with Create React App
+### 🧠 React Quiz
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+**React Quiz** is an interactive quiz web app built with React.  
+It challenges users with multiple-choice questions and provides instant feedback — all with the help of React’s Context API and useReducer hook for clean state management.
 
-## Available Scripts
+---
 
-In the project directory, you can run:
+### 🚀 Features
 
-### `npm start`
+- 🧠 Interactive Quiz Flow — Answer multiple-choice questions and track your performance in real time.
+- 📊 Score & Progress Display — View your current score and progress as you advance through the quiz.
+- 🏆 Highscore Tracking — Your highest score is saved and shown at the end of each quiz.
+- ⏱️ Countdown Timer — Can you solve it fast?
+- ⌨️ Keyboard Shortcuts — Use the Spacebar to continue and 1 / 2 / 3 / 4 keys to quickly select answers.
+- 🎨 Responsive UI — Clean, modern design built with CSS Modules for modular and maintainable styling.
+- ⚙️ Context + useReducer — Efficient state management for predictable quiz logic and easy scalability.
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+---
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+### 🧠 What I Learned
 
-### `npm test`
+While building React Quiz, I learned how to:
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+- Manage global state using **React Context Provider** and **useReducer**.  
+- Structure components for scalability and separation of logic vs. UI.  
+- Use **custom hooks** to handle events like keyboard shortcuts.  
+- Apply **CSS Modules** for style encapsulation and reusability.  
+- Implement clear UI feedback (correct/wrong/selected states).
 
-### `npm run build`
+---
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+### 🛠️ Tech Stack
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+- **React**
+- **JavaScript (ES6+)**
+- **CSS Modules**
+- **Context API + useReducer**
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+---
 
-### `npm run eject`
+### 💻 Getting Started
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+1. **Clone the repository**
+   ```bash
+   git clone https://github.com/your-username/react-quiz.git
+   cd react-quiz
+   ```
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+2. **Install dependencies**
+   ```bash
+   npm install
+   ```
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+3. **Start the development server**
+   ```bash
+   npm start
+   ```
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+4.	Start the JSON server (for serving quiz questions)
+   ```bash
+   npm run server
+   ```
 
-## Learn More
+Then open [http://localhost:3000](http://localhost:3000) in your browser.
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+---
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+### 🧩 Folder Structure
 
-### Code Splitting
+```
+react-quiz/
+├── src/
+│   ├── components/      # UI components (Button, Question, Options, etc.)
+│   ├── context/         # Context provider and reducer logic
+│   ├── hooks/           # Custom React hooks
+│   ├── index.js         # Entry point
+│   └── index.css/       # Global selectors
+└── public/
+    └── index.html
+```
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+---
 
-### Analyzing the Bundle Size
+### 📸 Screenshots
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
+<img width="2317" height="629" alt="image" src="https://github.com/user-attachments/assets/73b09845-bb4e-4b92-bf2e-5c81fcb97098" />
 
-### Making a Progressive Web App
+---
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
+### 🙋‍♂️ Author
 
-### Advanced Configuration
+**Long Pham**
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
+Feel free to connect or fork the project to enhance your own React practice.
 
-### Deployment
+---
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
+### 📜 License
 
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+This project is open source and available under the **MIT License**.
